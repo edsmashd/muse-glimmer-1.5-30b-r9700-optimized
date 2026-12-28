@@ -1,0 +1,15 @@
+{
+  "schema": "rdna4.mtp.vocab-shortlist.v1",
+  "vocabulary": 202048,
+  "size": 32768,
+  "ids_text": "mg-map-32768-cpr.ids.txt",
+  "ids_text_sha256": "c0fae438ca4ab5f6513e38e646bdef88c1bb69d8e35d991fe20bc662279b28fa",
+  "required_eog_ids": [
+    200000,
+    200001,
+    200007,
+    200008,
+    200022,
+    200023
+  ]
+}

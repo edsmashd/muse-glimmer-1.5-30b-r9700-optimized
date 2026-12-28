@@ -1,0 +1,593 @@
+{
+  "c0_base": {
+    "t1_a": {
+      "coding": {
+        "agg_tps": 113.6,
+        "p50_tps": 111.1,
+        "mean_mtp": 3.46,
+        "toks": 2560,
+        "sec": 22.54,
+        "per_prompt": [
+          120.0,
+          103.1,
+          110.2,
+          126.4,
+          111.1
+        ]
+      },
+      "prose": {
+        "agg_tps": 88.4,
+        "p50_tps": 86.6,
+        "mean_mtp": 2.69,
+        "toks": 2560,
+        "sec": 28.97,
+        "per_prompt": [
+          82.5,
+          86.6,
+          83.2,
+          99.1,
+          92.7
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 92.8,
+        "p50_tps": 90.5,
+        "mean_mtp": 2.84,
+        "toks": 2560,
+        "sec": 27.6,
+        "per_prompt": [
+          104.8,
+          105.9,
+          90.5,
+          81.9,
+          85.8
+        ]
+      },
+      "geomean_3dom": 97.7
+    },
+    "t1_b": {
+      "coding": {
+        "agg_tps": 113.3,
+        "p50_tps": 110.7,
+        "mean_mtp": 3.46,
+        "toks": 2560,
+        "sec": 22.59,
+        "per_prompt": [
+          119.4,
+          103.1,
+          110.6,
+          125.5,
+          110.7
+        ]
+      },
+      "prose": {
+        "agg_tps": 88.3,
+        "p50_tps": 86.2,
+        "mean_mtp": 2.69,
+        "toks": 2560,
+        "sec": 28.99,
+        "per_prompt": [
+          82.2,
+          86.2,
+          83.5,
+          98.9,
+          92.8
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 92.6,
+        "p50_tps": 89.9,
+        "mean_mtp": 2.84,
+        "toks": 2560,
+        "sec": 27.65,
+        "per_prompt": [
+          104.5,
+          105.7,
+          89.9,
+          81.8,
+          86.1
+        ]
+      },
+      "geomean_3dom": 97.5
+    },
+    "t1_mean": {
+      "coding": 113.4,
+      "prose": 88.3,
+      "reasoning": 92.7,
+      "geomean_3dom": 97.6
+    },
+    "t065": {
+      "coding": {
+        "agg_tps": 118.9,
+        "p50_tps": 123.1,
+        "mean_mtp": 3.59,
+        "toks": 2560,
+        "sec": 21.53,
+        "per_prompt": [
+          131.6,
+          112.5,
+          105.8,
+          123.1,
+          125.2
+        ]
+      },
+      "prose": {
+        "agg_tps": 91.8,
+        "p50_tps": 90.7,
+        "mean_mtp": 2.77,
+        "toks": 2560,
+        "sec": 27.88,
+        "per_prompt": [
+          88.1,
+          86.7,
+          93.5,
+          101.7,
+          90.7
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 95.7,
+        "p50_tps": 96.6,
+        "mean_mtp": 2.9,
+        "toks": 2560,
+        "sec": 26.76,
+        "per_prompt": [
+          111.6,
+          96.6,
+          95.7,
+          81.3,
+          98.0
+        ]
+      },
+      "geomean_3dom": 101.5
+    },
+    "env": {}
+  },
+  "c1_sig085": {
+    "t1_a": {
+      "coding": {
+        "agg_tps": 113.8,
+        "p50_tps": 113.4,
+        "mean_mtp": 3.43,
+        "toks": 2560,
+        "sec": 22.49,
+        "per_prompt": [
+          109.5,
+          110.3,
+          120.5,
+          116.0,
+          113.4
+        ]
+      },
+      "prose": {
+        "agg_tps": 96.6,
+        "p50_tps": 91.8,
+        "mean_mtp": 3.0,
+        "toks": 2560,
+        "sec": 26.5,
+        "per_prompt": [
+          136.1,
+          84.4,
+          85.0,
+          100.9,
+          91.8
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 91.5,
+        "p50_tps": 92.5,
+        "mean_mtp": 2.76,
+        "toks": 2560,
+        "sec": 27.98,
+        "per_prompt": [
+          96.9,
+          96.0,
+          89.8,
+          83.6,
+          92.5
+        ]
+      },
+      "geomean_3dom": 100.2
+    },
+    "t1_b": {
+      "coding": {
+        "agg_tps": 114.1,
+        "p50_tps": 113.8,
+        "mean_mtp": 3.43,
+        "toks": 2560,
+        "sec": 22.43,
+        "per_prompt": [
+          109.9,
+          110.5,
+          121.1,
+          116.3,
+          113.8
+        ]
+      },
+      "prose": {
+        "agg_tps": 96.8,
+        "p50_tps": 92.2,
+        "mean_mtp": 3.0,
+        "toks": 2560,
+        "sec": 26.45,
+        "per_prompt": [
+          136.5,
+          84.8,
+          84.9,
+          100.7,
+          92.2
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 91.8,
+        "p50_tps": 92.5,
+        "mean_mtp": 2.76,
+        "toks": 2560,
+        "sec": 27.88,
+        "per_prompt": [
+          97.0,
+          96.2,
+          90.7,
+          84.0,
+          92.5
+        ]
+      },
+      "geomean_3dom": 100.5
+    },
+    "t1_mean": {
+      "coding": 113.9,
+      "prose": 96.7,
+      "reasoning": 91.7,
+      "geomean_3dom": 100.35
+    },
+    "t065": {
+      "coding": {
+        "agg_tps": 114.2,
+        "p50_tps": 115.9,
+        "mean_mtp": 3.45,
+        "toks": 2560,
+        "sec": 22.41,
+        "per_prompt": [
+          121.5,
+          107.2,
+          108.5,
+          115.9,
+          119.4
+        ]
+      },
+      "prose": {
+        "agg_tps": 96.5,
+        "p50_tps": 91.4,
+        "mean_mtp": 2.97,
+        "toks": 2560,
+        "sec": 26.53,
+        "per_prompt": [
+          116.4,
+          88.6,
+          91.4,
+          112.2,
+          82.8
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 95.2,
+        "p50_tps": 92.3,
+        "mean_mtp": 2.9,
+        "toks": 2560,
+        "sec": 26.88,
+        "per_prompt": [
+          116.6,
+          92.5,
+          88.4,
+          91.2,
+          92.3
+        ]
+      },
+      "geomean_3dom": 101.6
+    },
+    "env": {
+      "IE_TREE_SIGMA": "0.85"
+    }
+  },
+  "c2_sig085_b63": {
+    "t1_a": {
+      "coding": {
+        "agg_tps": 113.9,
+        "p50_tps": 111.4,
+        "mean_mtp": 3.48,
+        "toks": 2560,
+        "sec": 22.47,
+        "per_prompt": [
+          123.2,
+          111.4,
+          98.6,
+          131.5,
+          110.5
+        ]
+      },
+      "prose": {
+        "agg_tps": 87.6,
+        "p50_tps": 84.8,
+        "mean_mtp": 2.67,
+        "toks": 2560,
+        "sec": 29.23,
+        "per_prompt": [
+          84.8,
+          82.7,
+          84.9,
+          105.0,
+          84.0
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 90.4,
+        "p50_tps": 90.9,
+        "mean_mtp": 2.75,
+        "toks": 2560,
+        "sec": 28.32,
+        "per_prompt": [
+          102.1,
+          92.7,
+          86.5,
+          82.2,
+          90.9
+        ]
+      },
+      "geomean_3dom": 96.6
+    },
+    "t1_b": {
+      "coding": {
+        "agg_tps": 114.1,
+        "p50_tps": 111.7,
+        "mean_mtp": 3.48,
+        "toks": 2560,
+        "sec": 22.43,
+        "per_prompt": [
+          123.3,
+          111.7,
+          98.9,
+          132.0,
+          110.3
+        ]
+      },
+      "prose": {
+        "agg_tps": 87.8,
+        "p50_tps": 84.8,
+        "mean_mtp": 2.67,
+        "toks": 2560,
+        "sec": 29.17,
+        "per_prompt": [
+          84.8,
+          82.8,
+          85.3,
+          105.3,
+          84.2
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 90.4,
+        "p50_tps": 91.0,
+        "mean_mtp": 2.75,
+        "toks": 2560,
+        "sec": 28.31,
+        "per_prompt": [
+          102.1,
+          92.6,
+          86.6,
+          82.2,
+          91.0
+        ]
+      },
+      "geomean_3dom": 96.7
+    },
+    "t1_mean": {
+      "coding": 114.0,
+      "prose": 87.7,
+      "reasoning": 90.4,
+      "geomean_3dom": 96.65
+    },
+    "t065": {
+      "coding": {
+        "agg_tps": 116.4,
+        "p50_tps": 117.6,
+        "mean_mtp": 3.56,
+        "toks": 2560,
+        "sec": 22.0,
+        "per_prompt": [
+          117.6,
+          108.2,
+          101.8,
+          142.9,
+          119.1
+        ]
+      },
+      "prose": {
+        "agg_tps": 91.3,
+        "p50_tps": 91.1,
+        "mean_mtp": 2.77,
+        "toks": 2560,
+        "sec": 28.04,
+        "per_prompt": [
+          85.1,
+          86.7,
+          91.1,
+          104.2,
+          91.6
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 95.6,
+        "p50_tps": 96.0,
+        "mean_mtp": 2.91,
+        "toks": 2560,
+        "sec": 26.78,
+        "per_prompt": [
+          108.0,
+          96.0,
+          90.6,
+          88.3,
+          97.2
+        ]
+      },
+      "geomean_3dom": 100.5
+    },
+    "env": {
+      "IE_TREE_SIGMA": "0.85",
+      "IE_TREE_B": "63",
+      "IE_TREE_PMIN": "0.012",
+      "IE_TREE_PMIN_TILE": "0.008",
+      "IE_TREE_TILE_LOOKAHEAD": "1"
+    }
+  },
+  "c3_sig075_b63": {
+    "t1_a": {
+      "coding": {
+        "agg_tps": 109.6,
+        "p50_tps": 105.2,
+        "mean_mtp": 3.33,
+        "toks": 2560,
+        "sec": 23.36,
+        "per_prompt": [
+          102.8,
+          105.2,
+          104.9,
+          122.6,
+          114.9
+        ]
+      },
+      "prose": {
+        "agg_tps": 96.7,
+        "p50_tps": 93.8,
+        "mean_mtp": 3.05,
+        "toks": 2560,
+        "sec": 26.48,
+        "per_prompt": [
+          144.5,
+          83.4,
+          80.3,
+          103.1,
+          93.8
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 88.8,
+        "p50_tps": 89.4,
+        "mean_mtp": 2.69,
+        "toks": 2560,
+        "sec": 28.83,
+        "per_prompt": [
+          96.6,
+          84.8,
+          89.4,
+          84.3,
+          90.1
+        ]
+      },
+      "geomean_3dom": 98.0
+    },
+    "t1_b": {
+      "coding": {
+        "agg_tps": 109.3,
+        "p50_tps": 105.6,
+        "mean_mtp": 3.33,
+        "toks": 2560,
+        "sec": 23.43,
+        "per_prompt": [
+          102.3,
+          105.6,
+          104.4,
+          121.9,
+          114.5
+        ]
+      },
+      "prose": {
+        "agg_tps": 95.9,
+        "p50_tps": 93.1,
+        "mean_mtp": 3.05,
+        "toks": 2560,
+        "sec": 26.7,
+        "per_prompt": [
+          142.9,
+          82.9,
+          79.8,
+          101.9,
+          93.1
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 88.3,
+        "p50_tps": 88.6,
+        "mean_mtp": 2.69,
+        "toks": 2560,
+        "sec": 29.0,
+        "per_prompt": [
+          95.9,
+          84.0,
+          88.6,
+          84.0,
+          89.9
+        ]
+      },
+      "geomean_3dom": 97.5
+    },
+    "t1_mean": {
+      "coding": 109.4,
+      "prose": 96.3,
+      "reasoning": 88.5,
+      "geomean_3dom": 97.75
+    },
+    "t065": {
+      "coding": {
+        "agg_tps": 116.1,
+        "p50_tps": 114.4,
+        "mean_mtp": 3.52,
+        "toks": 2560,
+        "sec": 22.05,
+        "per_prompt": [
+          128.6,
+          114.4,
+          107.6,
+          121.2,
+          111.1
+        ]
+      },
+      "prose": {
+        "agg_tps": 90.8,
+        "p50_tps": 87.7,
+        "mean_mtp": 2.76,
+        "toks": 2560,
+        "sec": 28.19,
+        "per_prompt": [
+          84.6,
+          87.7,
+          86.9,
+          103.4,
+          93.9
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 93.2,
+        "p50_tps": 92.0,
+        "mean_mtp": 2.85,
+        "toks": 2560,
+        "sec": 27.48,
+        "per_prompt": [
+          113.3,
+          92.1,
+          88.5,
+          84.7,
+          92.0
+        ]
+      },
+      "geomean_3dom": 99.4
+    },
+    "env": {
+      "IE_TREE_SIGMA": "0.75",
+      "IE_TREE_B": "63",
+      "IE_TREE_PMIN": "0.010",
+      "IE_TREE_PMIN_TILE": "0.008",
+      "IE_TREE_TILE_LOOKAHEAD": "1",
+      "IE_TREE_OFF_MULT": "0.62"
+    }
+  }
+}

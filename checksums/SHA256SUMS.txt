@@ -1,0 +1,6 @@
+30c442d1e2d7c109a930df5c052718ba897052f9aebcce2b710ec4b589de6302  dflash-w71-g256-cq4.gguf
+15a6cf8beb8c480db1be73b2cb5bdb03aae430abeaee5b56a0f1fe1d0d08f752  mg-map-32768-cpr.manifest.json
+638bff03d01a73b9a6efb869f8044e629f42664e947d1fc41956cdc192d584fa  Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf
+c4710bf65bd1434e801932207a8912944b0b00153c748949fd76b266f7e5eb48  mmproj-Muse-Glimmer-1.5-30B-Q8_0.gguf
+1afe795017403bdf4c4477d555c5334e3a68da3682043f3b2a2dce2d677ef6b1  Muse-Glimmer-1.5-30B-Uncensored-LoRA.gguf
+c0fae438ca4ab5f6513e38e646bdef88c1bb69d8e35d991fe20bc662279b28fa  mg-map-32768-cpr.ids.txt

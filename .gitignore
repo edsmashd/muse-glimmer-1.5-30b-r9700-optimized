@@ -1,0 +1,11 @@
+build/
+models/
+logs/
+*.gguf
+*.hsaco
+*.exe
+*.o
+*.bc
+*.log
+__pycache__/
+.venv/

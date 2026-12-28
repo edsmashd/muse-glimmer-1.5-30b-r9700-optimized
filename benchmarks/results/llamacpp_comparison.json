@@ -1,0 +1,220 @@
+{
+  "rocm": {
+    "llama_bench": [
+      {
+        "n_prompt": 1024,
+        "n_gen": 0,
+        "n_depth": 0,
+        "avg_ts": 1429.5,
+        "stddev_ts": 17.47
+      },
+      {
+        "n_prompt": 4096,
+        "n_gen": 0,
+        "n_depth": 0,
+        "avg_ts": 1397.02,
+        "stddev_ts": 2.16
+      },
+      {
+        "n_prompt": 0,
+        "n_gen": 256,
+        "n_depth": 0,
+        "avg_ts": 35.75,
+        "stddev_ts": 0.13
+      },
+      {
+        "n_prompt": 1024,
+        "n_gen": 0,
+        "n_depth": 4096,
+        "avg_ts": 1299.08,
+        "stddev_ts": 7.26
+      },
+      {
+        "n_prompt": 4096,
+        "n_gen": 0,
+        "n_depth": 4096,
+        "avg_ts": 1310.19,
+        "stddev_ts": 2.04
+      },
+      {
+        "n_prompt": 0,
+        "n_gen": 256,
+        "n_depth": 4096,
+        "avg_ts": 34.63,
+        "stddev_ts": 0.04
+      },
+      {
+        "n_prompt": 1024,
+        "n_gen": 0,
+        "n_depth": 16384,
+        "avg_ts": 1186.87,
+        "stddev_ts": 3.93
+      },
+      {
+        "n_prompt": 4096,
+        "n_gen": 0,
+        "n_depth": 16384,
+        "avg_ts": 1202.01,
+        "stddev_ts": 0.14
+      },
+      {
+        "n_prompt": 0,
+        "n_gen": 256,
+        "n_depth": 16384,
+        "avg_ts": 34.05,
+        "stddev_ts": 0.06
+      }
+    ],
+    "live_15prompt_t1": {
+      "coding": {
+        "agg_tps": 34.2,
+        "p50_tps": 34.2,
+        "toks": 2560,
+        "sec": 74.8,
+        "per_prompt": [
+          34.4,
+          34.2,
+          34.2,
+          34.2,
+          34.1
+        ]
+      },
+      "prose": {
+        "agg_tps": 34.1,
+        "p50_tps": 34.1,
+        "toks": 2560,
+        "sec": 75.13,
+        "per_prompt": [
+          34.2,
+          34.1,
+          34.1,
+          34.0,
+          34.0
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 34.1,
+        "p50_tps": 34.0,
+        "toks": 2560,
+        "sec": 75.17,
+        "per_prompt": [
+          34.1,
+          34.1,
+          34.0,
+          34.0,
+          34.0
+        ]
+      },
+      "geomean_3dom": 34.1
+    }
+  },
+  "vulkan": {
+    "llama_bench": [
+      {
+        "n_prompt": 1024,
+        "n_gen": 0,
+        "n_depth": 0,
+        "avg_ts": 916.14,
+        "stddev_ts": 3.16
+      },
+      {
+        "n_prompt": 4096,
+        "n_gen": 0,
+        "n_depth": 0,
+        "avg_ts": 881.35,
+        "stddev_ts": 1.98
+      },
+      {
+        "n_prompt": 0,
+        "n_gen": 256,
+        "n_depth": 0,
+        "avg_ts": 33.83,
+        "stddev_ts": 0.09
+      },
+      {
+        "n_prompt": 1024,
+        "n_gen": 0,
+        "n_depth": 4096,
+        "avg_ts": 850.47,
+        "stddev_ts": 1.27
+      },
+      {
+        "n_prompt": 4096,
+        "n_gen": 0,
+        "n_depth": 4096,
+        "avg_ts": 841.72,
+        "stddev_ts": 0.63
+      },
+      {
+        "n_prompt": 0,
+        "n_gen": 256,
+        "n_depth": 4096,
+        "avg_ts": 33.22,
+        "stddev_ts": 0.25
+      },
+      {
+        "n_prompt": 1024,
+        "n_gen": 0,
+        "n_depth": 16384,
+        "avg_ts": 788.41,
+        "stddev_ts": 2.32
+      },
+      {
+        "n_prompt": 4096,
+        "n_gen": 0,
+        "n_depth": 16384,
+        "avg_ts": 785.29,
+        "stddev_ts": 0.16
+      },
+      {
+        "n_prompt": 0,
+        "n_gen": 256,
+        "n_depth": 16384,
+        "avg_ts": 32.87,
+        "stddev_ts": 0.15
+      }
+    ],
+    "live_15prompt_t1": {
+      "coding": {
+        "agg_tps": 32.6,
+        "p50_tps": 32.6,
+        "toks": 2560,
+        "sec": 78.47,
+        "per_prompt": [
+          32.7,
+          32.6,
+          32.6,
+          32.6,
+          32.6
+        ]
+      },
+      "prose": {
+        "agg_tps": 32.7,
+        "p50_tps": 32.7,
+        "toks": 2560,
+        "sec": 78.36,
+        "per_prompt": [
+          32.6,
+          32.6,
+          32.8,
+          32.7,
+          32.7
+        ]
+      },
+      "reasoning": {
+        "agg_tps": 32.6,
+        "p50_tps": 32.6,
+        "toks": 2560,
+        "sec": 78.54,
+        "per_prompt": [
+          32.6,
+          32.7,
+          32.7,
+          32.5,
+          32.6
+        ]
+      },
+      "geomean_3dom": 32.6
+    }
+  }
+}
