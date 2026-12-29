@@ -1,5 +1,7 @@
 # Muse-Glimmer-1.5-30B Optimized for AMD Radeon AI PRO R9700 (gfx1201, RDNA 4)
 
+![AMD Radeon AI PRO R9700 Wave 83 Cert 3 Benchmarks](assets/benchmark_r9700_wave83.png)
+
 **100% lossless (`0.0000` KLD) bare-metal RDNA 4 inference stack for Meta's QAT `Muse-Glimmer-1.5-30B` (`27.85B` params) on a single 32 GB AMD Radeon AI PRO R9700 — with full 262,144-token context, Vision (`0 MB` persistent VRAM), 8 GB pinned DDR5 L2 prefix cache, and our custom `DFlash-W71` speculative drafter.**
 
 - **2.94×–3.08× faster normal decode** than stock `llama.cpp` ROCm 10.0 / Vulkan on the exact same R9700 (`100.35 tok/s` hard cold 15-prompt geomean vs `34.1` ROCm / `32.6` Vulkan; up to `137.1 tok/s` coding, `141.0 tok/s` 32K QA, and **`361–397 tok/s` (`10.6×`)** tool calling).
