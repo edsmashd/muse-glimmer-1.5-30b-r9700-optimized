@@ -9,6 +9,8 @@
 - **92–95% of physical GDDR6 pin bandwidth (`589–609 GB/s` of `640 GB/s`)** and **98% of dense INT8 WMMA peak (`195.4 TOPS`)**, verified with **`39/39` zero VGPR spills (`sp=0, priv=0`)**.
 - **Zero hallucination / zero quality compromise:** **Full HumanEval `143/164 (87.2%)`**, **Full GSM8K `98/100 (98.0%)`**, **RULER 16K–227K `15/15 (100.0%)`**, **BFCL v3 `90.0%` (160) / `86.5%` (400) with `0/0` invalid JSON & `0/0` raw header leaks**, **`G0–G9 + Vision = 100%`**.
 - **Companion Hugging Face Drafter & Shortlist:** [`Smashdowne/Muse-Glimmer-1.5-30B-R9700-DFlash-W71`](https://huggingface.co/Smashdowne/Muse-Glimmer-1.5-30B-R9700-DFlash-W71)
+- **Hugging Face Stack Collection:** [`Fastest AMD R9700 (RDNA 4) Muse-Glimmer-1.5-30B Stack`](https://huggingface.co/collections/Smashdowne/fastest-amd-r9700-rdna-4-muse-glimmer-15-30b-stack-6b32fe627c7ce5bfe6260ff1)
+- **Methodology Skill (`Inference Doctor w/X-Ray`):** [`edsmashd/inference-doctor-xray`](https://github.com/edsmashd/inference-doctor-xray) — open-source zero-priors bare-metal silicon + weight X-Ray skill distilled from these 83 waves
 - **License:** Original kernels, patches, scripts, shortlists, configs, and benchmarks are licensed under **[`MIT + NO CLAUDE License (MITNC-1.0)`](LICENSE)**. Upstream GGUF weights remain **Apache-2.0**; see [`NOTICE.md`](NOTICE.md) for complete third-party attribution and clean upstream separation.
 
 ---
