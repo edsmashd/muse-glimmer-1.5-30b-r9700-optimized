@@ -2,6 +2,9 @@
 
 ![AMD Radeon AI PRO R9700 Wave 83 Cert 3 Benchmarks](assets/benchmark_r9700_wave83.png)
 
+> [!TIP]
+> **Try This Exact R9700 Stack Live — [Muse Narnia](https://musenarnia.pages.dev/):** Want to test this live (with our custom fiction/description Polish LoRA, 100+ tok/s, 128K context, uncensored, zero prompt logging, plus built-in Krea 2 inline scene art) in SillyTavern or any OpenAI-compatible client? Grab a **free 7-day trial (no card required — 500K output tokens + 25 scene images, code `MUSE-OPEN-7D`)** at **[https://musenarnia.pages.dev/](https://musenarnia.pages.dev/)**.
+
 **100% lossless (`0.0000` KLD) bare-metal RDNA 4 inference stack for Meta's QAT `Muse-Glimmer-1.5-30B` (`27.85B` params) on a single 32 GB AMD Radeon AI PRO R9700 — with full 262,144-token context, Vision (`0 MB` persistent VRAM), 8 GB pinned DDR5 L2 prefix cache, and our custom `DFlash-W71` speculative drafter.**
 
 - **2.94×–3.08× faster normal decode** than stock `llama.cpp` ROCm 10.0 / Vulkan on the exact same R9700 (`100.35 tok/s` hard cold 15-prompt geomean vs `34.1` ROCm / `32.6` Vulkan; up to `137.1 tok/s` coding, `141.0 tok/s` 32K QA, and **`361–397 tok/s` (`10.6×`)** tool calling).
